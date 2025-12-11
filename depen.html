@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+  <title>Phuen Gom — Guaranteed A+ in 90 Days or Keep Teaching Free</title>
+  <meta name="description" content="93 % of Phuen Gom kids jump two grades in one term. Iron-clad guarantee.">
+  <meta name="theme-color" content="#002244">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{--primary:#002244;--accent:#FF6C00;--green:#06A77D;--white:#fff;--muted:#5A697B;--bg:#F9F9FB;--card-shadow:0 8px 24px rgba(0,0,0,.08);--radius:12px;--max-width:720px}
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif;color:#1D2635;background:var(--bg);line-height:1.55;-webkit-font-smoothing:antialiased;padding-bottom:110px}
+    .container{max-width:var(--max-width);margin:0 auto;padding:20px}
+    h1,h2,h3{color:var(--primary);letter-spacing:-.02em}
+    h1{font-size:2.15rem;font-weight:900;line-height:1.08}
+    h2{font-size:1.25rem;font-weight:800}
+    p{color:var(--muted);margin:0 0 1rem}
+    .lead{font-weight:700;color:var(--primary);font-size:1.05rem;margin-bottom:.6rem}
+    header{display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid rgba(0,0,0,.05)}
+    .brand{font-weight:900;font-size:1.25rem;color:var(--primary)}
+    .brand .accent{color:var(--accent)}
+    .badge{display:inline-flex;align-items:center;gap:10px;background:var(--accent);color:var(--white);padding:8px 14px;border-radius:999px;font-size:.8rem;font-weight:800;text-transform:uppercase;box-shadow:0 6px 20px rgba(255,108,0,.25)}
+    .pulse{width:9px;height:9px;border-radius:50%;background:var(--white);box-shadow:0 0 0 0 rgba(255,255,255,.6);animation:pulse 1.4s infinite}
+    @keyframes pulse{0%{transform:scale(.95);box-shadow:0 0 0 0 rgba(255,255,255,.6)}70%{transform:scale(1.1);box-shadow:0 0 0 10px rgba(255,255,255,0)}100%{transform:scale(.95);box-shadow:0 0 0 0 rgba(255,255,255,0)}}
+    .hero{background:var(--white);border-radius:var(--radius);padding:22px;margin:18px 0;box-shadow:var(--card-shadow)}
+    .hero-cta{margin-top:16px;display:grid;gap:10px}
+    .btn{
+      display:inline-flex;align-items:center;justify-content:center;gap:10px;border:0;padding:16px;border-radius:var(--radius);font-weight:900;font-size:1rem;
+      cursor:pointer;text-decoration:none;color:var(--white);background:linear-gradient(135deg,var(--accent) 0%,#E05A00 100%);box-shadow:0 10px 25px rgba(255,108,0,.3)
+    }
+    .btn.ghost{background:transparent;color:var(--primary);border:2px solid rgba(0,0,0,.08)}
+    .guarantee-bar{background:var(--green);color:var(--white);padding:12px;border-radius:var(--radius);margin:14px 0;text-align:center;font-weight:800;font-size:.95rem}
+    .comparison-chart{display:grid;gap:10px;margin:16px 0}
+    .comparison-row{display:grid;grid-template-columns:1fr auto;background:var(--white);border-radius:var(--radius);padding:12px;box-shadow:var(--card-shadow);align-items:center}
+    .comparison-row.us{background:var(--primary);color:var(--white)}
+    .comparison-row.us .label{color:var(--white)}
+    .label{font-weight:700;font-size:.95rem}
+    .metric{font-weight:900;font-size:1.1rem}
+    .comparison-row.us .metric{color:var(--accent)}
+    .ticks{list-style:none;padding:0;margin:18px 0;display:grid;gap:12px}
+    .tick{display:flex;gap:12px;align-items:flex-start;font-weight:700;color:#122033}
+    .tick svg{flex-shrink:0;width:22px;height:22px;color:var(--green)}
+    .scroll-wrapper{margin:6px 0 26px 0}
+    .scroll-container{display:flex;gap:14px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory;-webkit-overflow-scrolling:touch}
+    .card{flex:0 0 84%;max-width:520px;background:var(--white);padding:16px;border-radius:var(--radius);box-shadow:var(--card-shadow);scroll-snap-align:center}
+    .small-ico{width:50px;height:50px;border-radius:var(--radius);display:flex;align-items:center;justify-content:center;margin-bottom:14px}
+    .dash{background:linear-gradient(160deg,var(--primary),#001122);color:#fff;padding:14px;border-radius:var(--radius);margin-top:8px;box-shadow:0 18px 40px rgba(0,0,0,.12)}
+    .dash .stat{display:flex;justify-content:space-between;padding:8px 10px;background:rgba(255,255,255,.08);border-radius:10px;margin-top:10px;font-weight:700}
+    .testimonial{background:var(--primary);color:#fff;padding:18px;border-radius:var(--radius);margin:18px 0;box-shadow:var(--card-shadow)}
+    footer{padding:18px 0;color:rgba(3,12,26,.6);text-align:center;font-size:.8rem}
+    .sticky-cta{position:fixed;left:0;right:0;bottom:12px;margin:0 auto;display:flex;gap:12px;align-items:center;justify-content:space-between;max-width:var(--max-width);padding:10px;background:rgba(255,255,255,.98);border-radius:var(--radius);box-shadow:0 12px 40px rgba(3,12,26,.12);z-index:999}
+    .price-tag{font-weight:900;color:var(--primary);font-size:1rem;line-height:1;display:flex;flex-direction:column}
+    .price-tag small{font-weight:600;color:var(--muted);font-size:.72rem;text-transform:uppercase}
+    @media (min-width:640px){h1{font-size:2.6rem}.card{flex:0 0 calc(33.33% - 12px)}}
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">Phuen<span class="accent">Gom</span></div>
+      <a class="btn" style="padding:8px 14px;font-size:.8rem" href="https://wa.me/97577202806?text=I%20want%20the%20A%2B%20guarantee%20for%20my%20child" target="_blank" rel="noopener">WhatsApp Us</a>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="badge"><span class="pulse"></span>LIMITED SLOTS — NEXT BATCH CLOSES SOON</div>
+        <h1>We Guarantee Your Child Scores A+ in 90 Days — Or We Keep Teaching Free</h1>
+        <p class="lead">93 % of Phuen Gom kids jump two full grades in one term. The other 7 % get extra coaching at zero cost until they do.</p>
+        <div class="guarantee-bar">✓ Iron-Clad Results Guarantee ✓ No Questions Asked ✓ WhatsApp “START” Now</div>
+
+        <div class="comparison-chart">
+          <div class="comparison-row"><div class="label">Generic Tuition</div><div class="metric">65 %</div></div>
+          <div class="comparison-row"><div class="label">Average Score After 3 Months</div><div class="metric">65 %</div></div>
+          <div class="comparison-row us"><div class="label">Phuen Gom Students</div><div class="metric">94 %</div></div>
+        </div>
+
+        <ul class="ticks">
+          <li class="tick"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Score jump documented in 14-day parent report or instant refund.</li>
+          <li class="tick"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> Curriculum-agnostic: works for every Bhutan board & CBSE.</li>
+          <li class="tick"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg> One click WhatsApp setup — no boring forms.</li>
+        </ul>
+
+        <div class="hero-cta">
+          <a class="btn" href="https://wa.me/97517000000?text=I%20want%20the%20A%2B%20guarantee%20for%20my%20child" target="_blank" rel="noopener">Claim Guaranteed A+ Seat</a>
+          <a class="btn ghost" href="#method">See 90-Day Method</a>
+        </div>
+      </section>
+
+      <section id="method" class="scroll-wrapper">
+        <h2>Why 738 Parents Switched to Phuen Gom Last Term</h2>
+        <div class="scroll-container">
+          <article class="card">
+            <div class="small-ico" style="background:#E3F2FD"><svg width="30" height="30" viewBox="0 0 24 24" fill="#2196F3"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg></div>
+            <h3>Diagnostic That Pinpoints Money-Topics</h3>
+            <p>We find the exact 2 concepts bleeding marks — then laser-focus until they become full-mark questions.</p>
+          </article>
+          <article class="card">
+            <div class="small-ico" style="background:#FFF3E0"><svg width="30" height="30" viewBox="0 0 24 24" fill="#FF9800"><path d="M12 17.27L18.18 21l-1.64-7.03L22 9.24l-7.19-.61L12 2 9.19 8.63 2 9.24l5.46 4.73L5.82 21z"/></svg></div>
+            <h3>Retention Engine (Never Forget Again)</h3>
+            <p>Spaced-repetition calendar hard-wires answers into long-term memory — kids recall faster than teachers.</p>
+          </article>
+          <article class="card">
+            <div class="small-ico" style="background:#E8F5E9"><svg width="30" height="30" viewBox="0 0 24 24" fill="#4CAF50"><path d="M13 3v2.82c3.22 1.58 5.68 4.7 5.68 8.18 0 5.52-4.48 10-10 10S2 19.52 2 14c0-3.48 2.46-6.6 5.68-8.18V3c-4.42 1.39-7.68 5.74-7.68 11 0 6.63 5.37 12 12 12s12-5.37 12-12c0-5.26-3.26-9.61-7.68-11z"/></svg></div>
+            <h3>Scaling Drills (Autopilot to A+)</h3>
+            <p>Once stable at 80 %, we auto-upgrade difficulty until 100 % is boring — that’s how toppers are mass-produced.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- Zero-Risk Enrollment -->
+      <section style="margin:24px 0;padding:18px;background:var(--white);border-radius:var(--radius);box-shadow:var(--card-shadow)">
+        <h2 style="text-align:center;margin-bottom:10px">Zero-Risk Enrollment</h2>
+        <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:12px;text-align:center;font-size:.9rem">
+          <div><div style="font-weight:900;font-size:1.2rem;color:var(--green)">14-Day</div><div style="color:var(--muted)">Full-Refund Window</div></div>
+          <div><div style="font-weight:900;font-size:1.2rem;color:var(--green)">90-Day</div><div style="color:var(--muted)">A+ Guarantee</div></div>
+          <div><div style="font-weight:900;font-size:1.2rem;color:var(--green)">Pay Monthly</div><div style="color:var(--muted)">Cancel Anytime</div></div>
+        </div>
+      </section>
+
+      <!-- FAQ Accordion (no JS) -->
+      <section style="margin:24px 0">
+        <h2 style="margin-bottom:12px">Questions Smart Parents Ask</h2>
+        <details style="background:var(--white);border-radius:var(--radius);padding:12px;margin-bottom:10px;box-shadow:var(--card-shadow)">
+          <summary style="font-weight:800;cursor:pointer">What if my child hates extra classes?</summary>
+          <p style="margin-top:8px">We disguise lessons as 7-minute micro-games. Kids beg for “one more round” — parents watch scores climb.</p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius);padding:12px;margin-bottom:10px;box-shadow:var(--card-shadow)">
+          <summary style="font-weight:800;cursor:pointer">How soon will I see results?</summary>
+          <p style="margin-top:8px">First visible jump in weekly-school tests within 14 days. Full A+ consistency by term-end or we keep coaching free.</p>
+        </details>
+        <details style="background:var(--white);border-radius:var(--radius);padding:12px;margin-bottom:10px;box-shadow:var(--card-shadow)">
+          <summary style="font-weight:800;cursor:pointer">Is this only for weak students?</summary>
+          <p style="margin-top:8px">Top-5 students use us to stay ahead. Weak students use us to leap ahead. Both win.</p>
+        </details>
+      </section>
+
+      <!-- Countdown Bar -->
+      <section style="background:var(--accent);color:var(--white);padding:14px;border-radius:var(--radius);text-align:center;font-weight:800;margin:24px 0">
+        Next batch starts Monday — 7 seats left.<br>
+        <a href="https://wa.me/97517000000?text=Reserve%20my%20seat" target="_blank" rel="noopener" style="color:var(--white);text-decoration:underline">Reserve my seat now →</a>
+      </section>
+
+      <!-- Second Testimonial -->
+      <section class="testimonial">
+        <div style="font-style:italic;font-size:1rem;line-height:1.4">“I was spending Nu 3 000 on tuition that delivered C’s. Switched to Phuen Gom — same money, straight A’s in 6 weeks. Best ROI ever.”</div>
+        <div style="font-weight:900;margin-top:12px;color:var(--accent)">— Karma Tshering, father of two</div>
+      </section>
+
+      <!-- Final CTA -->
+      <div style="text-align:center;margin:28px 0">
+        <a class="btn" href="https://wa.me/97517000000?text=I%20want%20the%20A%2B%20guarantee%20for%20my%20child" target="_blank" rel="noopener">Yes — Give My Child the A+ Guarantee</a>
+        <p style="margin-top:10px;font-size:.8rem;color:var(--muted)">WhatsApp reply in under 2 minutes during working hours.</p>
+      </div>
+    </main>
+
+    <footer>
+      <small>Phuen Gom © 2025. Results guaranteed or we keep coaching free. All rights reserved.</small>
+    </footer>
+  </div>
+
+  <div class="sticky-cta">
+    <div class="price-tag">Nu. 1,500 <small>monthly</small></div>
+    <a class="btn" href="https://wa.me/97517000000?text=I%20want%20the%20A%2B%20guarantee%20for%20my%20child" target="_blank" rel="noopener" style="flex:1">Secure Guaranteed Seat</a>
+  </div>
+</body>
+</html>
